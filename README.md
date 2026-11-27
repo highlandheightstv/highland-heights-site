@@ -8,4 +8,4 @@ Live site for Highland Heights, 1273 Courthouse Dr, Driggs, Idaho.
 
 Every push to `main` deploys automatically through Netlify.
 
-Placeholders still to fill in `index.html`: `APPLICATION_FORM_URL`, `LEASING_EMAIL`, and the bracketed items like [MOVE-IN DATE].
+Placeholders still to fill in `index.html`: `APPLICATION_FORM_URL`, and the bracketed items like [MOVE-IN DATE].
