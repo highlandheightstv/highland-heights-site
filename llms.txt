@@ -19,3 +19,8 @@
 ## Pages
 - [Home page](https://highlandheightsliving.com/): floor plans, pricing, amenities, finishes, FAQ, application
 - [Employer housing overview (PDF)](https://highlandheightsliving.com/highland-heights-employer-housing.pdf): block and corporate leases for employers
+- [Floor plans and pricing](https://highlandheightsliving.com/floor-plans.html): both floor plans, rents, monthly costs, availability
+- [Employer housing](https://highlandheightsliving.com/employer-housing.html): block, corporate, and preferred-employer leases
+- [Pet-friendly apartments](https://highlandheightsliving.com/pet-friendly.html): pet policy and fees
+- [FAQ](https://highlandheightsliving.com/faq.html): answers on rent, dates, utilities, pets, parking, roommates, applying
+- [Google Maps listing](https://maps.app.goo.gl/GGJsKnikg1r6zqrCA)
