@@ -31,6 +31,16 @@ body{margin:0;background:#F6EEE4}
 a{color:#5E3F28}a:hover{color:#2A2119}
 input,select,button{font:inherit}
 img{max-width:100%;display:block}
+.navtoggle{position:absolute;opacity:0;pointer-events:none}
+.navbtn{display:none}
+@media (max-width:900px){
+header{flex-wrap:nowrap !important;padding-top:14px !important;padding-bottom:14px !important}
+.navbtn{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-weight:600;font-size:15px;color:#5E3F28;padding:10px 4px;min-height:44px}
+.mainnav{display:none !important;position:absolute;left:0;right:0;top:100%;z-index:40;background:#F6EEE4;border-bottom:1px solid #E2D2BF;flex-direction:column;gap:0 !important;padding:8px clamp(20px,5vw,72px) 16px}
+.mainnav a{padding:12px 0;border-bottom:1px solid #EADCCB;font-size:17px}
+.navtoggle:checked ~ .mainnav{display:flex !important}
+.hdr-cta{display:none !important}
+}
 .mobile-bar{display:none;font-family:Inter,system-ui,sans-serif}
 @media (max-width:760px){.mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#2A2119}
 .mobile-bar a{flex:1;text-align:center;font-weight:700;font-size:16px;padding:14px 8px;border-radius:4px;text-decoration:none}
@@ -42,9 +52,11 @@ body{padding-bottom:76px}
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #2A2119; background: #F6EEE4; width: 100%;">
 
-<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px clamp(20px, 5vw, 72px); border-bottom: 1px solid #E2D2BF;">
+<header style="position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px clamp(20px, 5vw, 72px); border-bottom: 1px solid #E2D2BF;">
 <a href="#top" style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.04em; text-decoration: none; color: #2A2119;">HIGHLAND HEIGHTS</a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; font-weight: 500;">
+<input type="checkbox" id="navtoggle" class="navtoggle" aria-label="Open menu">
+<label for="navtoggle" class="navbtn"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>Menu</label>
+<nav class="mainnav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; font-weight: 500;">
 <a href="#plans" style="text-decoration: none;">Floor plans</a>
 <a href="#amenities" style="text-decoration: none;">Amenities</a>
 <a href="#neighborhood" style="text-decoration: none;">Neighborhood</a>
@@ -54,7 +66,7 @@ body{padding-bottom:76px}
 <a href="#faq" style="text-decoration: none;">FAQ</a>
 <a href="#apply" style="text-decoration: none; font-weight: 700;">Apply now</a>
 </nav>
-<a href="#tour" style="background: #5E3F28; color: #F6EEE4; text-decoration: none; font-weight: 600; font-size: 15px; padding: 13px 22px; border-radius: 4px;">Book a tour</a>
+<a class="hdr-cta" href="#tour" style="background: #5E3F28; color: #F6EEE4; text-decoration: none; font-weight: 600; font-size: 15px; padding: 13px 22px; border-radius: 4px;">Book a tour</a>
 </header>
 
 <section id="top" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding: clamp(40px, 7vw, 96px) clamp(20px, 5vw, 72px);">
@@ -278,6 +290,7 @@ body{padding-bottom:76px}
 
 </div>
 <nav class="mobile-bar" aria-label="Quick actions"><a href="#tour" style="background: #F6EEE4; color: #5E3F28;">Book a tour</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSeWwzOrjgVoZtCmbcmmWdqcnyEkjeqCVhP21U7D9asxNdwE2w/viewform" target="_blank" rel="noopener" style="background: #B98A5E; color: #2A2119;">Apply</a></nav>
+<script>document.querySelectorAll(".mainnav a").forEach(function(l){l.addEventListener("click",function(){document.getElementById("navtoggle").checked=false;});});</script>
 <script>
 // Tour requests: copy each one to the Highland Heights Google Sheet and applicant folders,
 // then submit to Netlify as a backup and show the thank-you page.

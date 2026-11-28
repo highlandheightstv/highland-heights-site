@@ -23,7 +23,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:#F6EEE4;color:#2A2119;font-family:Inter,system-ui,sans-serif;line-height:1.6}
 a{color:#5E3F28}a:hover{color:#2A2119}
-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:20px clamp(20px,5vw,72px);border-bottom:1px solid #E2D2BF}
+header{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:20px clamp(20px,5vw,72px);border-bottom:1px solid #E2D2BF}
 .logo{font-family:Archivo,sans-serif;font-weight:700;font-size:20px;letter-spacing:.04em;text-decoration:none;color:#2A2119}
 nav.main{display:flex;flex-wrap:wrap;gap:22px;font-size:15px;font-weight:500}
 nav.main a{text-decoration:none}
@@ -52,6 +52,14 @@ img.wide{width:100%;height:auto;border-radius:6px;display:block}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding:32px clamp(20px,5vw,72px);font-size:14px;color:#4A3A2C;border-top:1px solid #E2D2BF}
 footer a{color:#4A3A2C}
 .crumbs{font-size:14px;margin:0 0 20px}
+.navtoggle{position:absolute;opacity:0;pointer-events:none}
+.navbtn{display:none}
+@media (max-width:900px){header{flex-wrap:nowrap;padding-top:14px;padding-bottom:14px}
+.navbtn{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-weight:600;font-size:15px;color:#5E3F28;padding:10px 4px;min-height:44px}
+nav.main{display:none;position:absolute;left:0;right:0;top:100%;z-index:40;background:#F6EEE4;border-bottom:1px solid #E2D2BF;flex-direction:column;gap:0;padding:8px clamp(20px,5vw,72px) 16px}
+nav.main a{padding:12px 0;border-bottom:1px solid #EADCCB;font-size:17px}
+.navtoggle:checked ~ nav.main{display:flex}
+header .btn{display:none}}
 .mobile-bar{display:none;font-family:Inter,system-ui,sans-serif}
 @media (max-width:760px){.mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#2A2119}
 .mobile-bar a{flex:1;text-align:center;font-weight:700;font-size:16px;padding:14px 8px;border-radius:4px;text-decoration:none}
@@ -61,6 +69,8 @@ body{padding-bottom:76px}}
 <body>
 <header>
 <a class="logo" href="/">HIGHLAND HEIGHTS</a>
+<input type="checkbox" id="navtoggle" class="navtoggle" aria-label="Open menu">
+<label for="navtoggle" class="navbtn"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>Menu</label>
 <nav class="main" aria-label="Main">
 <a href="/floor-plans.html">Floor plans &amp; pricing</a>
 <a href="/employer-housing.html">Employer housing</a>
