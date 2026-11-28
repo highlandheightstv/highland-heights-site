@@ -31,6 +31,12 @@ body{margin:0;background:#F6EEE4}
 a{color:#5E3F28}a:hover{color:#2A2119}
 input,select,button{font:inherit}
 img{max-width:100%;display:block}
+.mobile-bar{display:none;font-family:Inter,system-ui,sans-serif}
+@media (max-width:760px){.mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#2A2119}
+.mobile-bar a{flex:1;text-align:center;font-weight:700;font-size:16px;padding:14px 8px;border-radius:4px;text-decoration:none}
+body{padding-bottom:76px}
+.av-fp{display:none}
+.av-table{min-width:0 !important}}
 </style>
 </head>
 <body>
@@ -44,6 +50,7 @@ img{max-width:100%;display:block}
 <a href="#neighborhood" style="text-decoration: none;">Neighborhood</a>
 <a href="#build" style="text-decoration: none;">The build</a>
 <a href="#employers" style="text-decoration: none;">Employers</a>
+<a href="#availability" style="text-decoration: none;">Availability</a>
 <a href="#faq" style="text-decoration: none;">FAQ</a>
 <a href="#apply" style="text-decoration: none; font-weight: 700;">Apply now</a>
 </nav>
@@ -96,6 +103,28 @@ img{max-width:100%;display:block}
 </div>
 </article>
 </div>
+</section>
+
+<section id="availability" style="padding: 0 clamp(20px, 5vw, 72px) clamp(56px, 8vw, 112px); display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; color: #5E3F28;">AVAILABILITY</p>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.08;">Two buildings. Two move-in windows.</h2>
+<div style="overflow-x: auto;">
+<table class="av-table" style="width: 100%; min-width: 520px; border-collapse: collapse; font-size: 16px;">
+<thead><tr><th style="padding: 0 12px 12px; border-bottom: 2px solid #5E3F28; text-align: left; font-size: 13px; letter-spacing: 0.1em; color: #5E3F28;">BUILDING</th><th style="padding: 0 12px 12px; border-bottom: 2px solid #5E3F28; text-align: left; font-size: 13px; letter-spacing: 0.1em; color: #5E3F28;">HOMES</th><th class="av-fp" style="padding: 0 12px 12px; border-bottom: 2px solid #5E3F28; text-align: left; font-size: 13px; letter-spacing: 0.1em; color: #5E3F28;">FLOOR PLANS</th><th style="padding: 0 12px 12px; border-bottom: 2px solid #5E3F28; text-align: left; font-size: 13px; letter-spacing: 0.1em; color: #5E3F28;">EST. MOVE-IN</th><th style="padding: 0 12px 12px; border-bottom: 2px solid #5E3F28; text-align: left; font-size: 13px; letter-spacing: 0.1em; color: #5E3F28;">STATUS</th></tr></thead>
+<tbody>
+<tr><td style="padding: 16px 12px; border-bottom: 1px solid #D9C3A9; text-align: left; vertical-align: top;"><strong>Building 1</strong></td><td style="padding: 16px 12px; border-bottom: 1px solid #D9C3A9; text-align: left; vertical-align: top;">33</td><td class="av-fp" style="padding: 16px 12px; border-bottom: 1px solid #D9C3A9; text-align: left; vertical-align: top;">2 bed / 2 bath<br>3 bed / 3 bath</td><td style="padding: 16px 12px; border-bottom: 1px solid #D9C3A9; text-align: left; vertical-align: top;">February 1, 2027</td><td style="padding: 16px 12px; border-bottom: 1px solid #D9C3A9; text-align: left; vertical-align: top;"><a href="#apply" style="font-weight: 700;">Pre-leasing now</a></td></tr>
+<tr><td style="padding: 16px 12px; border-bottom: 1px solid #D9C3A9; text-align: left; vertical-align: top;"><strong>Building 2</strong></td><td style="padding: 16px 12px; border-bottom: 1px solid #D9C3A9; text-align: left; vertical-align: top;">24</td><td class="av-fp" style="padding: 16px 12px; border-bottom: 1px solid #D9C3A9; text-align: left; vertical-align: top;">2 bed / 2 bath<br>3 bed / 3 bath</td><td style="padding: 16px 12px; border-bottom: 1px solid #D9C3A9; text-align: left; vertical-align: top;">Summer 2027</td><td style="padding: 16px 12px; border-bottom: 1px solid #D9C3A9; text-align: left; vertical-align: top;"><a href="#tour" style="font-weight: 700;">Join the waitlist</a></td></tr>
+</tbody></table>
+</div>
+<p style="margin: 0; font-size: 14px; color: #4A3A2C;">Move-in dates are estimates and can change with construction.</p>
+</div>
+<aside aria-label="Pre-leasing" style="flex: 1 1 300px; min-width: 0; background: #5E3F28; color: #F6EEE4; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 14px;">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #E6D3BE;">PRE-LEASING</p>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-size: 28px; line-height: 1.1;">First pick of homes and views.</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #E6D3BE;">Early applicants choose first from Building 1, including the premium homes facing the mountains and golf course, at opening rents.</p>
+<a href="#apply" style="align-self: flex-start; background: #F6EEE4; color: #5E3F28; text-decoration: none; font-weight: 700; padding: 14px 22px; border-radius: 4px;">Apply now</a>
+</aside>
 </section>
 
 <section id="amenities" style="background: #EFE3D4; padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: 40px;">
@@ -152,6 +181,8 @@ img{max-width:100%;display:block}
 <div style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid #D9C3A9; font-size: 17px;"><span>Jackson, WY</span><strong>55 min drive</strong></div>
 <div style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; font-size: 17px;"><span>Idaho Falls Regional Airport</span><strong>1 hr 20 min drive</strong></div>
 </div>
+<div style="flex: 1 1 100%; min-width: 0;"><iframe title="Map of Highland Heights, 273 Courthouse Dr, Driggs, Idaho" src="https://www.google.com/maps?q=273+Courthouse+Dr,+Driggs,+ID+83422&amp;output=embed" style="width: 100%; height: 380px; border: 0; border-radius: 6px;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<p style="margin: 8px 0 0; font-size: 14px;"><a href="https://www.google.com/maps/search/?api=1&amp;query=273+Courthouse+Dr,+Driggs,+ID+83422" target="_blank" rel="noopener">Open in Google Maps</a></p></div>
 </section>
 
 <section id="build" style="background: #2A2119; color: #F6EEE4; padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 48px; align-items: center;">
@@ -238,10 +269,12 @@ img{max-width:100%;display:block}
 <span style="display: flex; flex-direction: column; gap: 2px;"><span style="font-family: Archivo, sans-serif; font-weight: 700; letter-spacing: 0.04em; color: #2A2119;">HIGHLAND HEIGHTS</span><span style="font-size: 13px; color: #4A3A2C;">Life elevated.</span></span>
 <span>273 Courthouse Dr, Driggs, ID 83422 · 208-360-9873 · highlandheightsliving.com</span>
 <a href="https://www.instagram.com/highland_heights_tetonvalley/" target="_blank" rel="noopener" aria-label="Highland Heights on Instagram" style="display: inline-flex; align-items: center; gap: 6px; color: #4A3A2C;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle></svg>Instagram</a>
+<a href="privacy.html" style="color: #4A3A2C;">Privacy</a>
 <span>Equal Housing Opportunity</span>
 </footer>
 
 </div>
+<nav class="mobile-bar" aria-label="Quick actions"><a href="#tour" style="background: #F6EEE4; color: #5E3F28;">Book a tour</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSeWwzOrjgVoZtCmbcmmWdqcnyEkjeqCVhP21U7D9asxNdwE2w/viewform" target="_blank" rel="noopener" style="background: #B98A5E; color: #2A2119;">Apply</a></nav>
 <script>
 // Tour requests: copy each one to the Highland Heights Google Sheet and applicant folders,
 // then submit to Netlify as a backup and show the thank-you page.
