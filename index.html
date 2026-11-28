@@ -258,7 +258,7 @@ img{max-width:100%;display:block}
 // Tour requests: copy each one to the Highland Heights Google Sheet and applicant folders,
 // then submit to Netlify as a backup and show the thank-you page.
 (function () {
-  var ENDPOINT = 'TOUR_ENDPOINT_URL';
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwBgfez6gMjZDMUuph_r0zCQcVXfX6Lz1nM4Gs44kKPd0hyBypV3WlEV0G-eaA4_3ZZ0g/exec';
   var form = document.querySelector('form[name="tour"]');
   if (!form || ENDPOINT.indexOf('https://script.google.com/') !== 0) return;
   form.addEventListener('submit', function (ev) {
