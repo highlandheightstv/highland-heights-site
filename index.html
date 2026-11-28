@@ -24,7 +24,8 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When can I move in?", "acceptedAnswer": {"@type": "Answer", "text": "The first building is scheduled to open February 1, 2027, and the second in summer 2027. Construction dates can change, so join the waitlist and we'll keep you updated."}}, {"@type": "Question", "name": "What lease lengths do you offer?", "acceptedAnswer": {"@type": "Answer", "text": "Daily, weekly, monthly, 6-month, and 12-month stays, plus corporate leases for employers. Prices vary by lease length."}}, {"@type": "Question", "name": "Are pets allowed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pet rent is $40 per pet per month, plus a $200 non-refundable deposit for cleaning and deodorizing at move-out. There's a dog park on the property."}}, {"@type": "Question", "name": "What utilities are included?", "acceptedAnswer": {"@type": "Answer", "text": "Power is set up in the resident's name. 1-gig WiFi is $65/month. Water, sewer, and trash are a flat $100/month for 2-bedroom homes and $125/month for 3-bedroom homes. Each home has its own heating and air."}}, {"@type": "Question", "name": "Who handles snow removal?", "acceptedAnswer": {"@type": "Answer", "text": "We do. Snow removal for parking areas, walkways, and entries is handled by Highland Heights, so you can get to work on a powder morning without grabbing a shovel."}}, {"@type": "Question", "name": "Can roommates lease together?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The 3 bed / 3 bath was designed for it. One person is the responsible leaseholder, and every roommate completes an application and background check."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <style>
 html{scroll-behavior:smooth}
 body{margin:0;background:#F6EEE4}
@@ -47,13 +48,25 @@ header{flex-wrap:nowrap !important;padding-top:14px !important;padding-bottom:14
 body{padding-bottom:76px}
 .av-fp{display:none}
 .av-table{min-width:0 !important}}
+/* motion */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.22,.61,.36,1),transform 1.1s cubic-bezier(.22,.61,.36,1);transition-delay:var(--d,0s);will-change:opacity,transform}
+.js .rv.in{opacity:1;transform:none}
+.js .rv-img{clip-path:inset(6% 4% 6% 4% round 6px);transform:scale(1.06);transition:clip-path 1.4s cubic-bezier(.22,.61,.36,1),transform 1.8s cubic-bezier(.22,.61,.36,1)}
+.js .rv-img.in{clip-path:inset(0 0 0 0 round 6px);transform:none}
+.js .hero-in{opacity:0;transform:translateY(18px);animation:heroIn 1.2s cubic-bezier(.22,.61,.36,1) forwards;animation-delay:var(--d,0s)}
+@keyframes heroIn{to{opacity:1;transform:none}}
+header.sticky-hdr{position:sticky !important;top:0;z-index:50;background:rgba(246,238,228,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:box-shadow .4s ease,padding .4s ease}
+header.sticky-hdr.scrolled{box-shadow:0 6px 24px rgba(42,33,25,.08)}
+a,button{transition:background-color .3s ease,color .3s ease,opacity .3s ease,transform .3s ease}
+a[href="#tour"]:hover,a[href*="forms"]:hover,button:hover{transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){.js .rv,.js .rv-img,.js .hero-in{opacity:1 !important;transform:none !important;clip-path:none !important;animation:none !important;transition:none !important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #2A2119; background: #F6EEE4; width: 100%;">
 
 <header style="position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px clamp(20px, 5vw, 72px); border-bottom: 1px solid #E2D2BF;">
-<a href="#top" style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.04em; text-decoration: none; color: #2A2119;">HIGHLAND HEIGHTS</a>
+<a href="#top" style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; letter-spacing: 0.1em; text-decoration: none; color: #2A2119;">HIGHLAND HEIGHTS</a>
 <input type="checkbox" id="navtoggle" class="navtoggle" aria-label="Open menu">
 <label for="navtoggle" class="navbtn"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>Menu</label>
 <nav class="mainnav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; font-weight: 500;">
@@ -72,7 +85,7 @@ body{padding-bottom:76px}
 <section id="top" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding: clamp(40px, 7vw, 96px) clamp(20px, 5vw, 72px);">
 <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px;">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; color: #5E3F28;">NOW PRE-LEASING · DRIGGS, IDAHO</p>
-<h1 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 700; font-size: clamp(44px, 6vw, 80px); line-height: 0.98; letter-spacing: -0.02em;">Elevated living in the Tetons.</h1>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(52px, 6vw, 94px); line-height: 0.98; letter-spacing: -0.005em;">Elevated <em style="font-style: italic; font-weight: 500;">living</em> in the Tetons.</h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.55; max-width: 560px; color: #4A3A2C;">57 new residences in two buildings off Courthouse Drive. Three full baths, a full-size washer and dryer, private decks, quiet floors and walls, and mountain and golf course views from select homes. Walk to Main Street, park two cars, with storage available for bikes, skis, and gear.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px;">
 <a href="#tour" style="background: #5E3F28; color: #F6EEE4; text-decoration: none; font-weight: 600; padding: 16px 28px; border-radius: 4px;">Book a tour</a>
@@ -83,22 +96,22 @@ body{padding-bottom:76px}
 </section>
 
 <section aria-label="At a glance" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); background: #5E3F28; color: #F6EEE4;">
-<div style="padding: 32px clamp(20px, 3vw, 40px); border-right: 1px solid #7A5A40;"><div style="font-family: Archivo, sans-serif; font-size: 40px; font-weight: 700;">57</div><div style="font-size: 15px; margin-top: 4px;">New residences, 2 buildings</div></div>
-<div style="padding: 32px clamp(20px, 3vw, 40px); border-right: 1px solid #7A5A40;"><div style="font-family: Archivo, sans-serif; font-size: 40px; font-weight: 700;">3 / 3</div><div style="font-size: 15px; margin-top: 4px;">3 bed, 3 full bath · 1,480 sq ft</div></div>
-<div style="padding: 32px clamp(20px, 3vw, 40px); border-right: 1px solid #7A5A40;"><div style="font-family: Archivo, sans-serif; font-size: 40px; font-weight: 700;">2 / 2</div><div style="font-size: 15px; margin-top: 4px;">2 bed, 2 full bath · 1,202 sq ft</div></div>
-<div style="padding: 32px clamp(20px, 3vw, 40px);"><div style="font-family: Archivo, sans-serif; font-size: 40px; font-weight: 700;">On-site</div><div style="font-size: 15px; margin-top: 4px;">Property manager, right on the property</div></div>
+<div style="padding: 32px clamp(20px, 3vw, 40px); border-right: 1px solid #7A5A40;"><div style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 47px; font-weight: 600;">57</div><div style="font-size: 15px; margin-top: 4px;">New residences, 2 buildings</div></div>
+<div style="padding: 32px clamp(20px, 3vw, 40px); border-right: 1px solid #7A5A40;"><div style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 47px; font-weight: 600;">3 / 3</div><div style="font-size: 15px; margin-top: 4px;">3 bed, 3 full bath · 1,480 sq ft</div></div>
+<div style="padding: 32px clamp(20px, 3vw, 40px); border-right: 1px solid #7A5A40;"><div style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 47px; font-weight: 600;">2 / 2</div><div style="font-size: 15px; margin-top: 4px;">2 bed, 2 full bath · 1,202 sq ft</div></div>
+<div style="padding: 32px clamp(20px, 3vw, 40px);"><div style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 47px; font-weight: 600;">On-site</div><div style="font-size: 15px; margin-top: 4px;">Property manager, right on the property</div></div>
 </section>
 
 <section id="plans" style="padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: 40px;">
 <div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px;">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; color: #5E3F28;">FLOOR PLANS</p>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4vw, 52px); line-height: 1.05;">Generously sized.</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(40px, 4vw, 61px); line-height: 1.05; font-weight: 600;">Generously sized.</h2>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px;">
 <article style="background: #FFFFFF; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column;">
 <div style="height: 300px; background: #EADCCB; display: flex; align-items: center; justify-content: center; color: #5E3F28; font-size: 15px;">Floor plan drawing: 3 bed / 3 bath</div>
 <div style="padding: 32px; display: flex; flex-direction: column; gap: 16px;">
-<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;"><h3 style="margin: 0; font-family: Archivo, sans-serif; font-size: 30px;">The Dual Primary</h3><span style="font-size: 15px; color: #4A3A2C;">3 bed · 3 bath · 1,480 sq ft</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;"><h3 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 35px; font-weight: 600;">The Dual Primary</h3><span style="font-size: 15px; color: #4A3A2C;">3 bed · 3 bath · 1,480 sq ft</span></div>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A3A2C;">Two primary suites, each with a private en suite bath, plus a third bedroom next to a full hall bath. Built for roommates, two couples, or a family with guests.</p>
 <p style="margin: 0; font-size: 17px; font-weight: 600;">From $3,195/mo on a 12-month lease + $125 water, sewer &amp; trash · Est. move-in Feb 1, 2027</p>
 <p style="margin: 0; font-size: 15px; color: #4A3A2C;">Premium homes with mountain and golf course views from $3,395/mo + $125.</p>
@@ -108,7 +121,7 @@ body{padding-bottom:76px}
 <article style="background: #FFFFFF; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column;">
 <div style="height: 300px; background: #EADCCB; display: flex; align-items: center; justify-content: center; color: #5E3F28; font-size: 15px;">Floor plan drawing: 2 bed / 2 bath</div>
 <div style="padding: 32px; display: flex; flex-direction: column; gap: 16px;">
-<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;"><h3 style="margin: 0; font-family: Archivo, sans-serif; font-size: 30px;">The Primary Suite</h3><span style="font-size: 15px; color: #4A3A2C;">2 bed · 2 bath · 1,202 sq ft</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;"><h3 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 35px; font-weight: 600;">The Primary Suite</h3><span style="font-size: 15px; color: #4A3A2C;">2 bed · 2 bath · 1,202 sq ft</span></div>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A3A2C;">A private primary suite with its own bath, plus a second bedroom served by a full hall bath. Right-sized for couples, small families, and remote workers who want an office.</p>
 <p style="margin: 0; font-size: 17px; font-weight: 600;">From $2,395/mo on a 12-month lease + $100 water, sewer &amp; trash · Est. move-in Feb 1, 2027</p>
 <a href="#tour" style="align-self: flex-start; background: #5E3F28; color: #F6EEE4; text-decoration: none; font-weight: 600; padding: 14px 24px; border-radius: 4px;">Tour this plan</a>
@@ -121,7 +134,7 @@ body{padding-bottom:76px}
 <section id="availability" style="padding: 0 clamp(20px, 5vw, 72px) clamp(56px, 8vw, 112px); display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;">
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; color: #5E3F28;">AVAILABILITY</p>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.08;">Two buildings. Two move-in windows.</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(35px, 3.4vw, 52px); line-height: 1.08; font-weight: 600;">Two buildings. Two move-in windows.</h2>
 <div style="overflow-x: auto;">
 <table class="av-table" style="width: 100%; min-width: 520px; border-collapse: collapse; font-size: 16px;">
 <thead><tr><th style="padding: 0 12px 12px; border-bottom: 2px solid #5E3F28; text-align: left; font-size: 13px; letter-spacing: 0.1em; color: #5E3F28;">BUILDING</th><th style="padding: 0 12px 12px; border-bottom: 2px solid #5E3F28; text-align: left; font-size: 13px; letter-spacing: 0.1em; color: #5E3F28;">HOMES</th><th class="av-fp" style="padding: 0 12px 12px; border-bottom: 2px solid #5E3F28; text-align: left; font-size: 13px; letter-spacing: 0.1em; color: #5E3F28;">FLOOR PLANS</th><th style="padding: 0 12px 12px; border-bottom: 2px solid #5E3F28; text-align: left; font-size: 13px; letter-spacing: 0.1em; color: #5E3F28;">EST. MOVE-IN</th><th style="padding: 0 12px 12px; border-bottom: 2px solid #5E3F28; text-align: left; font-size: 13px; letter-spacing: 0.1em; color: #5E3F28;">STATUS</th></tr></thead>
@@ -134,7 +147,7 @@ body{padding-bottom:76px}
 </div>
 <aside aria-label="Pre-leasing" style="flex: 1 1 300px; min-width: 0; background: #5E3F28; color: #F6EEE4; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 14px;">
 <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #E6D3BE;">PRE-LEASING</p>
-<h3 style="margin: 0; font-family: Archivo, sans-serif; font-size: 28px; line-height: 1.1;">First pick of homes and views.</h3>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 33px; line-height: 1.1; font-weight: 600;">First pick of homes and views.</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #E6D3BE;">Early applicants choose first from Building 1, including the premium homes facing the mountains and golf course, at opening rents.</p>
 <a href="#apply" style="align-self: flex-start; background: #F6EEE4; color: #5E3F28; text-decoration: none; font-weight: 700; padding: 14px 22px; border-radius: 4px;">Apply now</a>
 </aside>
@@ -143,19 +156,19 @@ body{padding-bottom:76px}
 <section id="amenities" style="background: #EFE3D4; padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: 40px;">
 <div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px;">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; color: #5E3F28;">INSIDE AND OUT</p>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4vw, 52px); line-height: 1.05;">Premium upgrades.</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(40px, 4vw, 61px); line-height: 1.05; font-weight: 600;">Premium upgrades.</h2>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2px; background: #D9C3A9;">
-<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 8px; font-family: Archivo, sans-serif; font-size: 21px;">Built quiet</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">1-inch gypcrete over a sound mat on the upper floors, plus resilient channels in walls and ceilings for a dead-air gap that helps with sound transfer.</p></div>
-<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 8px; font-family: Archivo, sans-serif; font-size: 21px;">Pella windows and doors</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">High-end, tight-sealing, and built for Teton Valley winters.</p></div>
-<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 8px; font-family: Archivo, sans-serif; font-size: 21px;">Private 3-ton heat &amp; air</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Your own system and your own thermostat.</p></div>
-<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 8px; font-family: Archivo, sans-serif; font-size: 21px;">FULL-SIZE washer &amp; dryer</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Not a compact unit. Full-size machines in every home, plus a range, fridge, microwave, and dishwasher.</p></div>
-<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 8px; font-family: Archivo, sans-serif; font-size: 21px;">Gear storage</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Indoor bike storage and lockers for skis, boards, and fishing rods.</p></div>
-<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 8px; font-family: Archivo, sans-serif; font-size: 21px;">Two parking spaces</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Included with every home. Room for the truck and the daily driver.</p></div>
-<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 8px; font-family: Archivo, sans-serif; font-size: 21px;">Dog park &amp; playground</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">On the property, steps from your door.</p></div>
-<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 8px; font-family: Archivo, sans-serif; font-size: 21px;">Private decks</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Every home has its own deck.</p></div>
-<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 8px; font-family: Archivo, sans-serif; font-size: 21px;">Mountain &amp; golf course views</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Premium homes face the mountains and the golf course.</p></div>
-<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 8px; font-family: Archivo, sans-serif; font-size: 21px;">On-site manager</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Local help for maintenance and emergencies, right on the property.</p></div>
+<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 9px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; font-weight: 600;">Built quiet</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">1-inch gypcrete over a sound mat on the upper floors, plus resilient channels in walls and ceilings for a dead-air gap that helps with sound transfer.</p></div>
+<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 9px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; font-weight: 600;">Pella windows and doors</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">High-end, tight-sealing, and built for Teton Valley winters.</p></div>
+<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 9px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; font-weight: 600;">Private 3-ton heat &amp; air</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Your own system and your own thermostat.</p></div>
+<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 9px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; font-weight: 600;">FULL-SIZE washer &amp; dryer</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Not a compact unit. Full-size machines in every home, plus a range, fridge, microwave, and dishwasher.</p></div>
+<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 9px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; font-weight: 600;">Gear storage</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Indoor bike storage and lockers for skis, boards, and fishing rods.</p></div>
+<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 9px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; font-weight: 600;">Two parking spaces</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Included with every home. Room for the truck and the daily driver.</p></div>
+<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 9px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; font-weight: 600;">Dog park &amp; playground</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">On the property, steps from your door.</p></div>
+<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 9px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; font-weight: 600;">Private decks</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Every home has its own deck.</p></div>
+<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 9px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; font-weight: 600;">Mountain &amp; golf course views</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Premium homes face the mountains and the golf course.</p></div>
+<div style="background: #F6EEE4; padding: 28px;"><h3 style="margin: 0 0 9px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; font-weight: 600;">On-site manager</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">Local help for maintenance and emergencies, right on the property.</p></div>
 </div>
 </section>
 
@@ -166,20 +179,20 @@ body{padding-bottom:76px}
 <section id="life" style="padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: 40px;">
 <div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px;">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; color: #5E3F28;">RESIDENT LIFE</p>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4vw, 52px); line-height: 1.05;">Life elevated.</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(40px, 4vw, 61px); line-height: 1.05; font-weight: 600;">Life elevated.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A3A2C;">Highland Heights is a basecamp for people who chose the mountains on purpose. Your neighbors ski, fish, ride, and work here too.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px;">
-<div style="display: flex; flex-direction: column; gap: 12px;"><div style="height: 220px; background: #D9C3A9; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #5E3F28; font-size: 14px; text-align: center; padding: 16px; box-sizing: border-box;">Photo: neighbors around a fire pit, Tetons at dusk</div><h3 style="margin: 0; font-family: Archivo, sans-serif; font-size: 22px;">Resident nights</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">[Seasonal events: opening-day breakfast, skijoring weekend meetup, summer cookouts at the dog park]</p></div>
-<div style="display: flex; flex-direction: column; gap: 12px;"><div style="height: 220px; background: #D9C3A9; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #5E3F28; font-size: 14px; text-align: center; padding: 16px; box-sizing: border-box;">Photo: Main Street Driggs, coffee in hand</div><h3 style="margin: 0; font-family: Archivo, sans-serif; font-size: 22px;">Local perks</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">[Resident offers from Driggs partners: coffee, gear shops, tuning, restaurants]</p></div>
-<div style="display: flex; flex-direction: column; gap: 12px;"><div style="height: 220px; background: #D9C3A9; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #5E3F28; font-size: 14px; text-align: center; padding: 16px; box-sizing: border-box;">Photo: on-site manager greeting a resident</div><h3 style="margin: 0; font-family: Archivo, sans-serif; font-size: 22px;">Someone who knows your name</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">An on-site manager who handles the leaky faucet, the package, and the snowed-in Tuesday. Help is on the property, not across the pass.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px;"><div style="height: 220px; background: #D9C3A9; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #5E3F28; font-size: 14px; text-align: center; padding: 16px; box-sizing: border-box;">Photo: neighbors around a fire pit, Tetons at dusk</div><h3 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 600;">Resident nights</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">[Seasonal events: opening-day breakfast, skijoring weekend meetup, summer cookouts at the dog park]</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px;"><div style="height: 220px; background: #D9C3A9; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #5E3F28; font-size: 14px; text-align: center; padding: 16px; box-sizing: border-box;">Photo: Main Street Driggs, coffee in hand</div><h3 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 600;">Local perks</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">[Resident offers from Driggs partners: coffee, gear shops, tuning, restaurants]</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px;"><div style="height: 220px; background: #D9C3A9; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #5E3F28; font-size: 14px; text-align: center; padding: 16px; box-sizing: border-box;">Photo: on-site manager greeting a resident</div><h3 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 600;">Someone who knows your name</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A3A2C;">An on-site manager who handles the leaky faucet, the package, and the snowed-in Tuesday. Help is on the property, not across the pass.</p></div>
 </div>
 </section>
 
 <section id="neighborhood" style="padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 48px;">
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; color: #5E3F28;">THE NEIGHBORHOOD</p>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4vw, 52px); line-height: 1.05;">Walk to Main Street. Drive to the mountain.</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(40px, 4vw, 61px); line-height: 1.05; font-weight: 600;">Walk to Main Street. Drive to the mountain.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A3A2C;">Highland Heights sits just off Courthouse Drive in downtown Driggs. Main Street dining, shops, groceries, and the START bus to Jackson are a few minutes' walk from your door.</p>
 <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A3A2C;"><strong>Out the door all year:</strong> skijoring and Snowscapes in February, the Teton Valley Rodeo, the Balloon Rally in July, and Targhee Bluegrass in August.</p>
 </div>
@@ -202,7 +215,7 @@ body{padding-bottom:76px}
 <img src="images/exterior-front-right.jpg" alt="Rendering of Highland Heights from the street: stone base, rough-sawn wood siding, and covered entries" style="flex: 1 1 460px; min-width: 0; height: 460px; object-fit: cover; border-radius: 6px;">
 <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; color: #E6D3BE;">THE BUILD</p>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4vw, 52px); line-height: 1.05;">Built with the care of a custom mountain home.</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(40px, 4vw, 61px); line-height: 1.05; font-weight: 600;">Built with the care of a custom mountain home.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #E6D3BE;">Stone, rough-sawn wood, and construction made for real Teton Valley winters, from a team with decades of custom mountain homes behind it.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #E6D3BE;">Every home gets the same standard: 1-inch gypcrete over a sound mat, resilient-channel walls and ceilings, Pella windows, a full-size fridge, dishwasher, microwave, and oven, plus a full-size washer and dryer.</p>
 </div>
@@ -211,7 +224,7 @@ body{padding-bottom:76px}
 <section id="updates" style="background: #EFE3D4; padding: clamp(48px, 6vw, 88px) clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between;">
 <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 14px;">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; color: #5E3F28;">FOLLOW ALONG</p>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.08;">Watch Highland Heights go up.</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(35px, 3.4vw, 52px); line-height: 1.08; font-weight: 600;">Watch Highland Heights go up.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A3A2C;">Construction progress, first looks inside, and move-in news, posted as it happens on Instagram.</p>
 </div>
 <a href="https://www.instagram.com/highland_heights_tetonvalley/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; background: #5E3F28; color: #F6EEE4; text-decoration: none; font-weight: 600; padding: 16px 26px; border-radius: 4px;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle></svg>@highland_heights_tetonvalley</a>
@@ -220,7 +233,7 @@ body{padding-bottom:76px}
 <section id="employers" style="padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; border-bottom: 1px solid #E2D2BF;">
 <div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; color: #5E3F28;">FOR EMPLOYERS</p>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.08;">Housing for your team in Teton Valley.</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(35px, 3.4vw, 52px); line-height: 1.08; font-weight: 600;">Housing for your team in Teton Valley.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A3A2C;">Block leases and 12-month corporate leases for hospitals, resorts, schools, and contractors in Teton Valley and Jackson. One lease, one invoice, and an on-site manager your staff can call.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px;">
@@ -231,7 +244,7 @@ body{padding-bottom:76px}
 </section>
 
 <section id="faq" style="padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: 32px;">
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4vw, 52px);">Questions</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(40px, 4vw, 61px); font-weight: 600;">Questions</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px 48px;">
 <div><h3 style="margin: 0 0 8px; font-size: 18px;">When can I move in?</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A3A2C;">The first building is scheduled to open February 1, 2027, and the second in summer 2027. Construction dates can change, so join the waitlist and we'll keep you updated.</p></div>
 <div><h3 style="margin: 0 0 8px; font-size: 18px;">What lease lengths do you offer?</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A3A2C;">Daily, weekly, monthly, 6-month, and 12-month stays, plus corporate leases for employers. Prices vary by lease length.</p></div>
@@ -246,13 +259,13 @@ body{padding-bottom:76px}
 <section id="apply" style="background: #EFE3D4; padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 48px;">
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; color: #5E3F28;">APPLY NOW</p>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4vw, 52px); line-height: 1.05;">Apply in about 10 minutes.</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(40px, 4vw, 61px); line-height: 1.05; font-weight: 600;">Apply in about 10 minutes.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A3A2C;">Every adult who will live in the home applies separately. Once you submit, we email your references for you, and you'll get a secure link for the credit and background check.</p>
 <p style="margin: 0; font-size: 17px; font-weight: 600;">Application fee: $25 per adult</p>
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeWwzOrjgVoZtCmbcmmWdqcnyEkjeqCVhP21U7D9asxNdwE2w/viewform" target="_blank" rel="noopener" style="align-self: flex-start; background: #5E3F28; color: #F6EEE4; text-decoration: none; font-weight: 600; padding: 16px 28px; border-radius: 4px;">Start your application</a>
 </div>
 <div style="flex: 1 1 420px; min-width: 0; background: #F6EEE4; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 14px;">
-<h3 style="margin: 0; font-family: Archivo, sans-serif; font-size: 22px;">Have these ready</h3>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 600;">Have these ready</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A3A2C;">Your contact info and date of birth</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A3A2C;">Everyone moving in, plus pets and vehicles</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A3A2C;">Current address, rent, and your landlord's phone and email</p>
@@ -264,7 +277,7 @@ body{padding-bottom:76px}
 
 <section id="tour" style="background: #5E3F28; color: #F6EEE4; padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 48px;">
 <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-size: clamp(34px, 4vw, 52px); line-height: 1.05;">Book a tour or join the waitlist.</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(40px, 4vw, 61px); line-height: 1.05; font-weight: 600;">Book a tour or join the waitlist.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #E6D3BE;">Call Bryan at <a href="tel:2083609873" style="color: #F6EEE4;">208-360-9873</a> or send your details and we'll reach out.</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #E6D3BE;">273 Courthouse Dr<br>Driggs, Idaho 83422</p>
 </div>
@@ -281,7 +294,7 @@ body{padding-bottom:76px}
 </section>
 
 <footer style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding: 32px clamp(20px, 5vw, 72px); font-size: 14px; color: #4A3A2C;">
-<span style="display: flex; flex-direction: column; gap: 2px;"><span style="font-family: Archivo, sans-serif; font-weight: 700; letter-spacing: 0.04em; color: #2A2119;">HIGHLAND HEIGHTS</span><span style="font-size: 13px; color: #4A3A2C;">Life elevated.</span></span>
+<span style="display: flex; flex-direction: column; gap: 2px;"><span style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; letter-spacing: 0.1em; color: #2A2119;">HIGHLAND HEIGHTS</span><span style="font-size: 13px; color: #4A3A2C;">Life elevated.</span></span>
 <span>273 Courthouse Dr, Driggs, ID 83422 · 208-360-9873 · highlandheightsliving.com</span>
 <a href="https://www.instagram.com/highland_heights_tetonvalley/" target="_blank" rel="noopener" aria-label="Highland Heights on Instagram" style="display: inline-flex; align-items: center; gap: 6px; color: #4A3A2C;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle></svg>Instagram</a>
 <span style="display: flex; flex-wrap: wrap; gap: 6px 14px;"><a href="floor-plans.html" style="color: #4A3A2C;">Floor plans &amp; pricing</a><a href="employer-housing.html" style="color: #4A3A2C;">Employer housing</a><a href="pet-friendly.html" style="color: #4A3A2C;">Pet-friendly</a><a href="faq.html" style="color: #4A3A2C;">FAQ</a><a href="https://maps.app.goo.gl/GGJsKnikg1r6zqrCA" target="_blank" rel="noopener" style="color: #4A3A2C;">Google Maps</a><a href="privacy.html" style="color: #4A3A2C;">Privacy</a></span>
@@ -310,6 +323,28 @@ body{padding-bottom:76px}
       setTimeout(done, 4000);
     } catch (e) { done(); }
   });
+})();
+</script>
+<script>
+(function(){
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hdr=document.querySelector('header'); if(hdr){hdr.classList.add('sticky-hdr');
+    var onS=function(){hdr.classList.toggle('scrolled',window.scrollY>12)};onS();addEventListener('scroll',onS,{passive:true});}
+  if(reduce||!('IntersectionObserver' in window)){document.documentElement.classList.remove('js');return;}
+  var secs=Array.prototype.slice.call(document.querySelectorAll('section'));if(!secs.length){var m=document.querySelector('main');if(m)secs=[m];}
+  secs.forEach(function(s,si){
+    var kids=Array.prototype.slice.call(s.children);
+    if(si===0&&s.id==='top'){kids.forEach(function(k,i){k.classList.add('hero-in');k.style.setProperty('--d',(0.1+i*0.18)+'s')});return;}
+    kids.forEach(function(k,i){
+      if(k.tagName==='IMG'||(k.tagName==='FIGURE'&&k.querySelector('img'))){(k.tagName==='IMG'?k:k.querySelector('img')).classList.add('rv-img');}
+      var grid=k.children.length>1&&k.children.length<=8&&getComputedStyle(k).display.indexOf('grid')>-1;
+      if(!grid){k.classList.add('rv');k.style.setProperty('--d',Math.min(i,4)*0.12+'s');}
+      else{Array.prototype.forEach.call(k.children,function(c,j){c.classList.add('rv');c.style.setProperty('--d',(Math.min(i,4)*0.12+j*0.09)+'s')});}
+    });
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:0.08});
+  document.querySelectorAll('.rv,.rv-img').forEach(function(el){io.observe(el)});
+  setTimeout(function(){document.querySelectorAll('.rv,.rv-img').forEach(function(el){if(el.getBoundingClientRect().top<innerHeight)el.classList.add('in')})},50);
 })();
 </script>
 </body>
