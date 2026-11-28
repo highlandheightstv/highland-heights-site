@@ -265,7 +265,8 @@ img{max-width:100%;display:block}
     if (form.dataset.sent) return;
     ev.preventDefault();
     form.dataset.sent = '1';
-    var done = function () { form.submit(); };
+    var fired = false;
+    var done = function () { if (fired) return; fired = true; form.submit(); };
     try {
       fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(form)) })
         .then(done, done);
