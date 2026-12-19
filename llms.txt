@@ -35,3 +35,6 @@
 
 ## In the news
 - [Highland Heights opens pre-leasing for 57 apartments in downtown Driggs](https://www.tetonvalleynews.net/news/local/highland-heights-opens-pre-leasing-for-57-apartments-in-downtown-driggs/article_4371aa33-9ed2-4be4-950b-22478c306582.html) - Teton Valley News, December 2, 2026
+
+## Residents
+- [Resident portal login](https://highlandheightsapartments.managebuilding.com/Resident/portal/login): pay rent, set up autopay, submit maintenance requests (Buildium)
