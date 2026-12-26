@@ -29,7 +29,7 @@
 - [Pet-friendly apartments](https://highlandheightsliving.com/pet-friendly): pet policy and fees
 - [FAQ](https://highlandheightsliving.com/faq): answers on rent, dates, utilities, pets, parking, roommates, applying
 - [Renting in Driggs](https://highlandheightsliving.com/apartments-in-driggs): local guide to the Driggs rental market and Driggs vs Victor vs Tetonia
-- [Commuting to Jackson](https://highlandheightsliving.com/living-in-teton-valley-working-in-jackson): Teton Pass drive, START bus, winter closures, rent comparison
+- [Commuting to Jackson](https://highlandheightsliving.com/living-in-teton-valley-working-in-jackson): Teton Pass drive, START bus winter 2026-27 times and $10 fare, closures, Jackson rents compared with Highland Heights
 - [Moving to Driggs](https://highlandheightsliving.com/moving-to-driggs): seasons, schools, healthcare, groceries, getting around
 - [Rent and move-in costs](https://highlandheightsliving.com/driggs-rent-and-move-in-costs): monthly totals, up-front costs, and Idaho deposit rules
 - [Renting with roommates](https://highlandheightsliving.com/roommates-3-bedroom-apartments-driggs): cost per person, layout, parking, and how the lease works
@@ -57,3 +57,4 @@
 
 ## Residents
 - [Resident portal login](https://highlandheightsapartments.managebuilding.com/Resident/portal/login): pay rent, set up autopay, submit maintenance requests (Buildium)
+- [Victor and Tetonia](https://highlandheightsliving.com/victor-idaho-apartments): Renting in Victor and Tetonia, Idaho, the drive and bus to Jackson, and how Driggs compares
