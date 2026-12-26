@@ -8,5 +8,30 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('set', 'autoConfig', false, '1037072902229724');
+fbq('init', '1037072902229724');
+fbq('track', 'PageView');
+fbq('track', 'Lead');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a) return;
+  var h = a.getAttribute('href') || '';
+  if (h.indexOf('managebuilding.com/Resident/rental-application') !== -1) fbq('track', 'Lead');
+  else if (h.indexOf('tel:') === 0 || h.indexOf('mailto:') === 0) fbq('track', 'Contact');
+});
+</script>
+<!-- End Meta Pixel Code -->
 </head>
-<body><main><div class="band home done"><div><h1>Thanks. We got your details.</h1><p class="lede">Bryan will reach out soon to set up your tour. Questions in the meantime? Call or text <a href="tel:2083609873">208-360-9873</a>.</p><div class="ctas"><a class="btn" href="/">Back to Highland Heights</a></div></div></div></main></body></html>
+<body>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1037072902229724&amp;ev=PageView&amp;noscript=1"></noscript>
+<main><div class="band home done"><div><h1>Thanks. We got your details.</h1><p class="lede">Bryan will reach out soon to set up your tour. Questions in the meantime? Call or text <a href="tel:2083609873">208-360-9873</a>.</p><div class="ctas"><a class="btn" href="/">Back to Highland Heights</a></div></div></div></main></body></html>

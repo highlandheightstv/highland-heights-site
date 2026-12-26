@@ -13,8 +13,32 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('set', 'autoConfig', false, '1037072902229724');
+fbq('init', '1037072902229724');
+fbq('track', 'PageView');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a) return;
+  var h = a.getAttribute('href') || '';
+  if (h.indexOf('managebuilding.com/Resident/rental-application') !== -1) fbq('track', 'Lead');
+  else if (h.indexOf('tel:') === 0 || h.indexOf('mailto:') === 0) fbq('track', 'Contact');
+});
+</script>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1037072902229724&amp;ev=PageView&amp;noscript=1"></noscript>
+
 <header>
 <a class="logo" href="/">Highland Heights</a>
 <input type="checkbox" id="navtoggle" class="navtoggle" aria-label="Open menu">
@@ -33,7 +57,7 @@
 <p class="crumbs"><a href="/">Highland Heights</a> / Privacy</p><h1>Privacy Policy</h1>
 </div></div>
 <div class="body">
-<p>Last updated: November 28, 2026</p>
+<p>Last updated: December 26, 2026</p>
 
 <p>Highland Heights ("we," "us") operates highlandheightsliving.com and leases apartment homes at 273 Courthouse Dr, Driggs, Idaho 83422. This page explains what information we collect, how we use it, and the choices you have.</p>
 
@@ -55,8 +79,10 @@
 </ul>
 
 <h2>Who we share it with</h2>
-<p>We do not sell your information. We share it only with service providers that help us run the website and leasing process (for example, Buildium for rental applications, payments, and resident accounts; Google Workspace for email and file storage; and Netlify for website hosting), with references you list, with a tenant screening provider when you authorize a screening, and when required by law.</p>
+<p>We do not sell your information. We share it only with service providers that help us run the website and leasing process (for example, Buildium for rental applications, payments, and resident accounts; Google Workspace for email and file storage; Netlify for website hosting; and Meta for ad measurement, as described below), with references you list, with a tenant screening provider when you authorize a screening, and when required by law.</p>
 
+<h2>Advertising measurement</h2>
+<p>We use the Meta Pixel to measure how well our Facebook and Instagram ads work. It tells Meta which pages of this site you visit and whether you tap to apply, call, email, or send a tour request. It does not send your name, email address, phone number, or anything you type into a form. You can opt out in your Facebook or Instagram settings under Accounts Center, Ad preferences, or by blocking third-party cookies in your browser.</p>
 <h2>How long we keep it</h2>
 <p>We keep application and leasing records as long as needed for leasing, legal, and accounting purposes, then delete them.</p>
 
