@@ -24,32 +24,32 @@
 ## Pages
 - [Home page](https://highlandheightsliving.com/): floor plans, pricing, amenities, finishes, FAQ, application
 - [Employer housing overview (PDF)](https://highlandheightsliving.com/highland-heights-employer-housing.pdf): block and corporate leases for employers
-- [Floor plans and pricing](https://highlandheightsliving.com/floor-plans.html): both floor plans, rents, monthly costs, availability
-- [Employer housing](https://highlandheightsliving.com/employer-housing.html): block, corporate, and preferred-employer leases
-- [Pet-friendly apartments](https://highlandheightsliving.com/pet-friendly.html): pet policy and fees
-- [FAQ](https://highlandheightsliving.com/faq.html): answers on rent, dates, utilities, pets, parking, roommates, applying
-- [Renting in Driggs](https://highlandheightsliving.com/apartments-in-driggs.html): local guide to the Driggs rental market and Driggs vs Victor vs Tetonia
-- [Commuting to Jackson](https://highlandheightsliving.com/living-in-teton-valley-working-in-jackson.html): Teton Pass drive, START bus, winter closures, rent comparison
-- [Moving to Driggs](https://highlandheightsliving.com/moving-to-driggs.html): seasons, schools, healthcare, groceries, getting around
-- [Rent and move-in costs](https://highlandheightsliving.com/driggs-rent-and-move-in-costs.html): monthly totals, up-front costs, and Idaho deposit rules
-- [Renting with roommates](https://highlandheightsliving.com/roommates-3-bedroom-apartments-driggs.html): cost per person, layout, parking, and how the lease works
-- [Living near Grand Targhee](https://highlandheightsliving.com/living-near-grand-targhee.html): the drive, the shuttle, resort housing, and leases in town
-- [Driggs or Victor](https://highlandheightsliving.com/driggs-vs-victor.html): How Driggs and Victor compare for renters: the drive to Jackson, Grand Targhee, the bus, stores, and healthcare.
-- [Teton Pass closures](https://highlandheightsliving.com/teton-pass-closures.html): What happens when Teton Pass closes, how to check before you leave, the detour, and what the START commuter bus does.
-- [Driggs without a car](https://highlandheightsliving.com/driggs-without-a-car.html): What you can reach on foot from downtown Driggs, how the bus to Jackson and the Grand Targhee shuttle work, and where you will still need a ride.
-- [Winter in Driggs](https://highlandheightsliving.com/winter-in-driggs.html): Temperatures, snow, driving, and what to look for in a rental before your first winter in Driggs and Teton Valley.
-- [Housing near Teton Valley Health](https://highlandheightsliving.com/housing-near-teton-valley-health.html): Where hospital staff, travelers, and new hires can rent near Teton Valley Health in Driggs, Idaho, with walking distance, cost, and lease terms.
-- [Setting up utilities](https://highlandheightsliving.com/setting-up-utilities-in-driggs.html): Who to call for power in Driggs, what to set up before you move in, and how utilities work at Highland Heights.
-- [What makes an apartment quiet](https://highlandheightsliving.com/quiet-apartments-soundproofing.html): How sound travels between apartments, what gypcrete, sound mats, and resilient channel do, and what to ask on a tour.
-- [2 bedroom or 3 bedroom](https://highlandheightsliving.com/2-bedroom-vs-3-bedroom-driggs.html): Compare the 2 bed / 2 bath and 3 bed / 3 bath apartments at Highland Heights in Driggs, Idaho by size, layout, cost, and who each one suits.
-- [Accessible apartments](https://highlandheightsliving.com/accessible-apartments-driggs.html): ADA-accessible ground-floor apartments at Highland Heights in Driggs, Idaho, with sizes, opening dates, and how to ask for an accommodation.
-- [6-month leases and short stays](https://highlandheightsliving.com/6-month-leases-short-stays-driggs.html): Your options for renting in Driggs for a season, six months, or a year, and what to ask before you choose.
-- [What's happening in Driggs](https://highlandheightsliving.com/whats-happening-in-driggs.html): Upcoming local events, updated weekly
-- [What Driggs is like](https://highlandheightsliving.com/what-is-driggs-idaho-like.html): What Driggs, Idaho is known for and what daily life looks like: elevation, population, seasons, stores, healthcare, commuting, and housing.
-- [How far is Driggs from](https://highlandheightsliving.com/how-far-is-driggs-from.html): Drive times from Driggs, Idaho to Jackson Hole, Grand Teton, Yellowstone, Grand Targhee, Idaho Falls, Rexburg, Boise, and Salt Lake City.
-- [Cost of living](https://highlandheightsliving.com/driggs-idaho-cost-of-living.html): Why Driggs, Idaho is expensive, what homes and rent cost, how local income compares, and how to plan a monthly budget.
-- [Things to do](https://highlandheightsliving.com/things-to-do-in-driggs.html): What to do in Driggs, Idaho in winter, spring, summer, and fall: skiing, the Teton River, hiking, bike paths, markets, and local events.
-- [Jackson Hole employee housing](https://highlandheightsliving.com/jackson-hole-employee-housing.html): How employee housing works in Jackson Hole, what to ask an employer before you accept a job, and where to look if housing isn't offered.
+- [Floor plans and pricing](https://highlandheightsliving.com/floor-plans): both floor plans, rents, monthly costs, availability
+- [Employer housing](https://highlandheightsliving.com/employer-housing): block, corporate, and preferred-employer leases
+- [Pet-friendly apartments](https://highlandheightsliving.com/pet-friendly): pet policy and fees
+- [FAQ](https://highlandheightsliving.com/faq): answers on rent, dates, utilities, pets, parking, roommates, applying
+- [Renting in Driggs](https://highlandheightsliving.com/apartments-in-driggs): local guide to the Driggs rental market and Driggs vs Victor vs Tetonia
+- [Commuting to Jackson](https://highlandheightsliving.com/living-in-teton-valley-working-in-jackson): Teton Pass drive, START bus, winter closures, rent comparison
+- [Moving to Driggs](https://highlandheightsliving.com/moving-to-driggs): seasons, schools, healthcare, groceries, getting around
+- [Rent and move-in costs](https://highlandheightsliving.com/driggs-rent-and-move-in-costs): monthly totals, up-front costs, and Idaho deposit rules
+- [Renting with roommates](https://highlandheightsliving.com/roommates-3-bedroom-apartments-driggs): cost per person, layout, parking, and how the lease works
+- [Living near Grand Targhee](https://highlandheightsliving.com/living-near-grand-targhee): the drive, the shuttle, resort housing, and leases in town
+- [Driggs or Victor](https://highlandheightsliving.com/driggs-vs-victor): How Driggs and Victor compare for renters: the drive to Jackson, Grand Targhee, the bus, stores, and healthcare.
+- [Teton Pass closures](https://highlandheightsliving.com/teton-pass-closures): What happens when Teton Pass closes, how to check before you leave, the detour, and what the START commuter bus does.
+- [Driggs without a car](https://highlandheightsliving.com/driggs-without-a-car): What you can reach on foot from downtown Driggs, how the bus to Jackson and the Grand Targhee shuttle work, and where you will still need a ride.
+- [Winter in Driggs](https://highlandheightsliving.com/winter-in-driggs): Temperatures, snow, driving, and what to look for in a rental before your first winter in Driggs and Teton Valley.
+- [Housing near Teton Valley Health](https://highlandheightsliving.com/housing-near-teton-valley-health): Where hospital staff, travelers, and new hires can rent near Teton Valley Health in Driggs, Idaho, with walking distance, cost, and lease terms.
+- [Setting up utilities](https://highlandheightsliving.com/setting-up-utilities-in-driggs): Who to call for power in Driggs, what to set up before you move in, and how utilities work at Highland Heights.
+- [What makes an apartment quiet](https://highlandheightsliving.com/quiet-apartments-soundproofing): How sound travels between apartments, what gypcrete, sound mats, and resilient channel do, and what to ask on a tour.
+- [2 bedroom or 3 bedroom](https://highlandheightsliving.com/2-bedroom-vs-3-bedroom-driggs): Compare the 2 bed / 2 bath and 3 bed / 3 bath apartments at Highland Heights in Driggs, Idaho by size, layout, cost, and who each one suits.
+- [Accessible apartments](https://highlandheightsliving.com/accessible-apartments-driggs): ADA-accessible ground-floor apartments at Highland Heights in Driggs, Idaho, with sizes, opening dates, and how to ask for an accommodation.
+- [6-month leases and short stays](https://highlandheightsliving.com/6-month-leases-short-stays-driggs): Your options for renting in Driggs for a season, six months, or a year, and what to ask before you choose.
+- [What's happening in Driggs](https://highlandheightsliving.com/whats-happening-in-driggs): Upcoming local events, updated weekly
+- [What Driggs is like](https://highlandheightsliving.com/what-is-driggs-idaho-like): What Driggs, Idaho is known for and what daily life looks like: elevation, population, seasons, stores, healthcare, commuting, and housing.
+- [How far is Driggs from](https://highlandheightsliving.com/how-far-is-driggs-from): Drive times from Driggs, Idaho to Jackson Hole, Grand Teton, Yellowstone, Grand Targhee, Idaho Falls, Rexburg, Boise, and Salt Lake City.
+- [Cost of living](https://highlandheightsliving.com/driggs-idaho-cost-of-living): Why Driggs, Idaho is expensive, what homes and rent cost, how local income compares, and how to plan a monthly budget.
+- [Things to do](https://highlandheightsliving.com/things-to-do-in-driggs): What to do in Driggs, Idaho in winter, spring, summer, and fall: skiing, the Teton River, hiking, bike paths, markets, and local events.
+- [Jackson Hole employee housing](https://highlandheightsliving.com/jackson-hole-employee-housing): How employee housing works in Jackson Hole, what to ask an employer before you accept a job, and where to look if housing isn't offered.
 - [Google Maps listing](https://maps.app.goo.gl/GGJsKnikg1r6zqrCA)
 
 ## In the news
