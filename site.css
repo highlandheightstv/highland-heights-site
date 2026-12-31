@@ -13,7 +13,7 @@ p{margin:0 0 16px}a{color:var(--pine);text-underline-offset:4px}a:hover{color:va
 .band::before{content:"";position:absolute;inset:0;background:linear-gradient(#141815c7,#141815a6 45%,#141815d9)}
 .band>div{position:relative;max-width:1128px;margin:auto}.band a:not(.btn){color:#fff}
 .crumbs{font-size:14px;margin-bottom:18px}.lede{font-size:clamp(18px,1.7vw,21px);max-width:40em;margin:22px 0 0}
-.town{background-image:url(/images/home-downtown.jpg)}.site{background-image:url(/images/home-build.jpg)}.home{background-image:url(/images/kitchen.jpg)}.valley{background-image:url(/images/teton-valley-sunset-snowy-mountains.jpg);background-position:50% 45%}
+.town{background-image:url(/images/home-downtown.jpg)}.site{background-image:url(/images/home-build.jpg)}.home{background-image:url(/images/kitchen.jpg)}.valley{background-image:url(/images/teton-valley-sunset-snowy-mountains.jpg);background-position:50% 40%}.valley::before{background:linear-gradient(#1418158c,#14181559 40%,#141815bf)}
 
 header{position:absolute;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px var(--pad);color:#fff}
 header a{color:#fff;text-decoration:none}header a:hover{color:#fff;text-decoration:underline}
